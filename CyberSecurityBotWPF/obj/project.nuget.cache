@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "j0AEObyCmSk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Student\\source\\repos\\CyberSecurityBotWPF\\CyberSecurityBotWPF.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Student\\.nuget\\packages\\system.speech\\10.0.8\\system.speech.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
